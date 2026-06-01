@@ -1,0 +1,2 @@
+listtt = []
+print(bool(listtt))
